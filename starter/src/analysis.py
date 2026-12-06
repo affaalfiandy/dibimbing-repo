@@ -13,6 +13,11 @@ def revenue_per_product(rows):
         total[r["product"]] += int(r["qty"]) * int(r["price"])
     return dict(total)
 
+
+def total_revenue(rows):
+    return sum(int(r["qty"]) * int(r["price"]) for r in rows)
+
+
 def nama_saya_affa():
     print("HALO NAmA SAYA AFFA")
 
@@ -25,3 +30,4 @@ if __name__ == "__main__":
     print("Pendapatan per produk:")
     for product, value in sorted(revenue_per_product(rows).items()):
         print(f"- {product}: Rp{value:,}")
+    print(f"Total pendapatan: Rp{total_revenue(rows):,}")
