@@ -19,6 +19,9 @@ def nama_saya_affa():
 def calculate_mbg():
     print("MBG OKE")
 
+def saya_feivel():
+    pass
+
 
 if __name__ == "__main__":
     rows = load()
